@@ -15,4 +15,4 @@ C · Python · Raspberry pi · ESP8266 · ESP32
 
 ### Education
 MSc in Electronic Engineering  
-Politecnico di Torino, Italy | 2026–Present
+Politecnico di Torino
